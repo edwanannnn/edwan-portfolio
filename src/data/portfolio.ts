@@ -18,6 +18,7 @@ export interface CertificationItem {
   shortName: string;
   issuer: string;
   issued: string;
+  description: string;
   verifyUrl: string;
 }
 
@@ -116,20 +117,28 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const TECH_GROUPS: TechGroup[] = [
   {
-    category: "Cloud & Infra",
-    items: ["AWS (EC2, S3, VPC, IAM)", "DigitalOcean", "Hetzner", "Ubuntu / Debian", "Terraform", "Ansible"],
+    category: "Cloud & Infrastructure",
+    items: ["AWS (EC2, S3, VPC, IAM)", "DigitalOcean", "Hetzner", "Linux (Ubuntu, Debian)", "Terraform (IaC)", "Ansible"],
   },
   {
     category: "Containers & CI/CD",
-    items: ["Docker", "Docker Compose", "Kubernetes", "GitHub Actions", "Trivy"],
+    items: ["Docker", "Docker Compose", "Kubernetes", "GitHub Actions", "Trivy", "GHCR", "Git"],
   },
   {
-    category: "Observability & Web",
-    items: ["Grafana", "Prometheus", "Node Exporter", "Nginx", "Let's Encrypt SSL", "PostgreSQL"],
+    category: "Observability & Networking",
+    items: ["Prometheus", "Grafana", "Node Exporter", "CloudWatch", "Nginx", "Let's Encrypt SSL"],
   },
   {
-    category: "Security & Languages",
-    items: ["UFW & Fail2ban", "SSH Hardening", "OWASP LLM Top 10", "Python", "Bash", "C / C++"],
+    category: "Databases & Messaging",
+    items: ["PostgreSQL", "MySQL", "Percona Server 8", "MariaDB", "Redis", "SQLite", "Apache Kafka"],
+  },
+  {
+    category: "Security",
+    items: ["Network Security", "SSH Hardening", "UFW & Fail2ban", "OWASP LLM Top 10", "Secure Code Review"],
+  },
+  {
+    category: "Programming Languages",
+    items: ["Python", "Bash Scripting", "JavaScript", "C / C++"],
   },
 ];
 
@@ -170,6 +179,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     shortName: "CNSF",
     issuer: "Red Team Leaders",
     issued: "Nov 2026",
+    description:
+      "Covers TCP/IP fundamentals, firewall hardening, traffic analysis, and core network defense practices.",
     verifyUrl: "https://courses.redteamleaders.com/exam-completion/9078b6aade8d614c",
   },
   {
@@ -177,6 +188,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     shortName: "CSCRB",
     issuer: "Red Team Leaders",
     issued: "Nov 2026",
+    description:
+      "Focuses on spotting insecure code patterns, injection flaws, and actionable security remediations.",
     verifyUrl: "https://courses.redteamleaders.com/exam-completion/0e6e6d5fcf07350d",
   },
   {
@@ -184,6 +197,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     shortName: "CLLMSP",
     issuer: "Red Team Leaders",
     issued: "Nov 2026",
+    description:
+      "Addresses OWASP LLM Top 10 risks, prompt injection mitigation, and securing production AI pipelines.",
     verifyUrl: "https://courses.redteamleaders.com/exam-completion/91a2aac9aacdd48f",
   },
   {
@@ -191,6 +206,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     shortName: "CC101",
     issuer: "Anthropic Academy",
     issued: "Sep 2026",
+    description:
+      "Demonstrates agentic CLI engineering workflows, automated debugging, and repository automation.",
     verifyUrl: "https://academy.claude.com/verify/6dff46d3a36c1f0f6f7b4102d80c0441",
   },
   {
@@ -198,6 +215,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     shortName: "AIFC",
     issuer: "Anthropic Academy",
     issued: "Sep 2026",
+    description:
+      "Validates practical fluency in applying frontier AI systems reliably across technical workflows.",
     verifyUrl: "https://academy.claude.com/verify/8fb82b79a6bf01f4968be7b7da364faa",
   },
 ];

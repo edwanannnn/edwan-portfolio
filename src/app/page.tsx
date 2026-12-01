@@ -282,7 +282,7 @@ export default function HomePage() {
             {CERTIFICATIONS.map((cert) => (
               <div
                 key={cert.name}
-                className="flex flex-col justify-between gap-2 px-5 py-4 sm:flex-row sm:items-center"
+                className="flex flex-col justify-between gap-3 px-5 py-4 sm:flex-row sm:items-center sm:gap-4"
               >
                 <div className="flex items-start gap-3">
                   <Award className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E]" />
@@ -293,8 +293,11 @@ export default function HomePage() {
                         ({cert.shortName})
                       </span>
                     </p>
-                    <p className="text-xs text-[#52525B]">
+                    <p className="mt-0.5 text-xs text-[#71717A]">
                       {cert.issuer} · {cert.issued}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#52525B]">
+                      {cert.description}
                     </p>
                   </div>
                 </div>
