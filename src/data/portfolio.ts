@@ -118,7 +118,17 @@ export const EXPERIENCES: ExperienceItem[] = [
 export const TECH_GROUPS: TechGroup[] = [
   {
     category: "Cloud & Infrastructure",
-    items: ["AWS (EC2, S3, VPC, IAM)", "DigitalOcean", "Hetzner", "Linux (Ubuntu, Debian)", "Terraform (IaC)", "Ansible"],
+    items: [
+      "AWS (EC2, S3, VPC, IAM)",
+      "DigitalOcean",
+      "Hetzner",
+      "GCP (Basic)",
+      "Azure (Basic)",
+      "Tencent Cloud (Basic)",
+      "Linux (Ubuntu, Debian)",
+      "Terraform (IaC)",
+      "Ansible",
+    ],
   },
   {
     category: "Containers & CI/CD",
